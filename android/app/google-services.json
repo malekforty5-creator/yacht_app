@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "148094880571",
+    "project_id": "ocean-luxury",
+    "storage_bucket": "ocean-luxury.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:148094880571:android:d695777ab35dd3ab85851e",
+        "android_client_info": {
+          "package_name": "com.example.yacht_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBCeGP_WjBZ0jXNbG3x2-6rM-3dYeXDs18"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
